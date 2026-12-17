@@ -1,3 +1,1 @@
-Final Product Developed
-
-Implementation completed. Product is in a functional state
+Working Through guidance on functionality to implement
