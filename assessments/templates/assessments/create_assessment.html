@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}
+New Assessment
+{% endblock %}
+
+{% block content %}
+
+<div class="assessment-page">
+
+    <h1>Assess an email address</h1>
+
+    <p>
+        Enter an email address that belongs to you or that you have
+        explicit permission to assess.
+    </p>
+
+    <p>
+        The email address will be checked against known publicly
+        reported data breaches.
+    </p>
+
+    <form method="post" action="{% url 'assessments:create' %}">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">
+            Run assessment
+        </button>
+    </form>
+
+</div>
+
+{% endblock %}
